@@ -12,9 +12,11 @@ This is a recreation of the classic Pong arcade game where two players control p
 - Save/load game functionality
 - Smooth paddle and ball physics
 
-{Provide a link to your YouTube demonstration.  It should be a 4-5 minute demo of the game being played and a walkthrough of the code.}
+## Video Presentation
 
-[Software Demo Video](http://youtube.link.goes.here)
+```bash
+https://drive.google.com/file/d/14PU-lrtLJeASdHIxstJS3OHuPTOVsYib/view?usp=sharing
+```
 
 ## Requirements
 
